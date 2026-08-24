@@ -1,4 +1,4 @@
-# Backend application by a Graph Database — Movie Connection Explorer
+# Backend application by a Graph Cogno Database — Movie Connection Explorer
 
 A full-stack web app that lets you explore movies through the web of actors,
 directors and genres that connect them — built on **CognoDB** (a managed
@@ -194,12 +194,24 @@ empty/error states, and credentials read only from environment variables.
 
 **Home Page**
 
+<img width="960" height="540" alt="Home" src="https://github.com/user-attachments/assets/8c536295-d61c-4b05-bf11-4eeecc371699" />
+
 **Movie Details**
+
+<img width="960" height="540" alt="Movie details" src="https://github.com/user-attachments/assets/014eecc6-bdda-422d-b4f2-07409a736a00" />
 
 **Similar Titles**
 
+<img width="960" height="540" alt="Similar titles" src="https://github.com/user-attachments/assets/dd803cfb-4bd1-43f8-8e71-cd771cbf85c1" />
+
 **Connections**
+
+<img width="960" height="540" alt="Connections" src="https://github.com/user-attachments/assets/864edc3f-391c-4316-9fa2-ddfcac1e68d9" />
 
 **CognoDB Browser**
 
+<img width="960" height="540" alt="CognoDB Browser" src="https://github.com/user-attachments/assets/90aaa2ab-3924-4578-ac45-ba643fe60ed3" />
+
 **CognoDB Connection**
+
+<img width="957" height="509" alt="CognoDB Connection" src="https://github.com/user-attachments/assets/4aef8c80-7ab0-44c9-b957-166522651ffa" />
