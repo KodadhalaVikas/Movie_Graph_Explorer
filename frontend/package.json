@@ -5,8 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "next build",
-    "preview": "next preview"
+    "build": "react build",
+    "preview": "react preview"
   },
   "dependencies": {
     "next": "^16.3.2",
