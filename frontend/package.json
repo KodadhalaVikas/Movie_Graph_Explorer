@@ -5,8 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+<<<<<<< HEAD
     "build": "vite build",
     "preview": "vite preview"
+=======
+    "build": "react build",
+    "preview": "react preview"
+>>>>>>> 6cd3a55ae1877f7556f4938434c98e63e9251ed3
   },
   "dependencies": {
     "react": "^18.3.1",
